@@ -24,7 +24,7 @@ That is the kind of work I want to do every day.
 
 ## My story
 
-I stayed up all night for weeks, studying nonstop, because I wanted to understand how security really works. I earned my CompTIA Security+, and I have a bachelor's degree in AI robotics.
+I stayed up all night for weeks, studying nonstop, because I wanted to understand how security really works. I earned my CompTIA Security+ in 2025. In December 2026 I finished my bachelor's degree in AI and robotics at Houston City College with a 4.0 GPA.
 
 Then I wanted hands-on practice. I tried to get into Microsoft Entra ID and tools like it, and I kept running into things I had to pay for. I already knew my way around Linux virtual machines, so I didn't let that stop me. This project uses free, open-source parts instead.
 
@@ -109,6 +109,12 @@ Each box is its own network zone, and a firewall blocks anything between them th
 ## See the code
 
 The code is private. I'm happy to share my screen and walk you through it in an interview.
+
+## More of my work
+
+- **[RackPulse](https://github.com/BrytBit/RackPulse)**, a server factory dashboard built with SQL and Tableau on simulated data. It traces a jump in test failures to one production line and one shift.
+- **Course Modality Analyzer**, my final degree project in Python and SQLite. It shows which of a college's 457 degrees and certificates a student can finish online each term. It read all 5,110 course requirements in the real catalog with no mismatches, and when it can't tell, it says so and asks a person.
+- **A scheduling app I built on contract in 2026.** Staff used to pull data by hand before every meeting. The scheduler who uses my app says it saves her six hours a day.
 
 ## Where I'm headed
 
